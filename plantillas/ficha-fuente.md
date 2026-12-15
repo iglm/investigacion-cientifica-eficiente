@@ -1,3 +1,5 @@
+**Español** · [English](ficha-fuente.en.md)
+
 # Ficha de fuente
 
 - **Cita completa (APA):**

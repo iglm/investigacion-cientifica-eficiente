@@ -1,3 +1,5 @@
+**Español** · [English](carriles-de-busqueda.en.md)
+
 # Carriles de búsqueda
 
 La eficiencia no viene de buscar más, sino de buscar en el orden correcto: primero la evidencia medida en el contexto de la decisión, después la del entorno, y solo entonces la mundial. Lo que venga de fuera se etiqueta `[extrapolación]` frente a lo local `[directa]`.

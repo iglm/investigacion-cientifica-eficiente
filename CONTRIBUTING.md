@@ -1,3 +1,5 @@
+**Español** · [English](CONTRIBUTING.en.md)
+
 # Cómo contribuir
 
 Este repositorio documenta un método en uso. Las contribuciones útiles son:

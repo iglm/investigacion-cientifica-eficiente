@@ -1,3 +1,5 @@
+**Español** · [English](bitacora-busqueda.en.md)
+
 # Bitácora de búsqueda — [pregunta]
 
 - **Pregunta exacta:**

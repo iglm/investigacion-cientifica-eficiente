@@ -1,6 +1,6 @@
-# Investigación científica eficiente
+**Español** · [English](README.en.md)
 
-**English:** [README.en.md](README.en.md)
+# Investigación científica eficiente
 
 Método abierto y reproducible para responder preguntas con evidencia real, sin inventar citas, sin perder tiempo en búsquedas sin rumbo y sin presentar una opinión como si fuera un dato.
 

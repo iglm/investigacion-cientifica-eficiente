@@ -1,3 +1,5 @@
+**Español** · [English](ejemplo-pregunta.en.md)
+
 # Ejemplo genérico (datos ficticios, marcados como ficticios)
 
 **Pregunta exacta:** ¿El tratamiento T reduce el problema P en el sistema S de mi contexto, y a qué costo?

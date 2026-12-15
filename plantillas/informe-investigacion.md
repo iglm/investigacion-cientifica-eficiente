@@ -1,3 +1,5 @@
+**Español** · [English](informe-investigacion.en.md)
+
 # Informe de investigación — [pregunta]
 
 - **Autor:**

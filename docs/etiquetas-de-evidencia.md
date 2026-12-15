@@ -1,3 +1,5 @@
+**Español** · [English](etiquetas-de-evidencia.en.md)
+
 # Etiquetas de evidencia
 
 Cada afirmación aplicada —una cifra, un efecto, una recomendación— lleva su etiqueta junto al dato, no al final del párrafo.

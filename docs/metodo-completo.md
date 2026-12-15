@@ -1,3 +1,5 @@
+**Español** · [English](metodo-completo.en.md)
+
 # Método completo
 
 ## 1. Antes de buscar

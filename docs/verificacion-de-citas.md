@@ -1,3 +1,5 @@
+**Español** · [English](verificacion-de-citas.en.md)
+
 # Verificación de citas
 
 Una bibliografía bonita no es una bibliografía verificada. Antes de entregar, toda lista de referencias pasa por esta compuerta.
