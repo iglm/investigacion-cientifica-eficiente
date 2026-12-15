@@ -30,7 +30,7 @@
 
 ## Sources
 
-[APA list with DOI or stable link and consultation date for each source.]
+[List in the document's declared style —APA, Vancouver, Chicago, MLA, IEEE, or another per destination and discipline— generated from the verified metadata, with DOI or stable link and consultation date per source.]
 
 ## Search log
 

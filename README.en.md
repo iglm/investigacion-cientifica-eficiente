@@ -89,6 +89,12 @@ python3 herramientas/verificar_dois.py --archivo dois.txt
 
 Detail: [docs/verificacion-de-citas.en.md](docs/verificacion-de-citas.en.md).
 
+## Citation styles
+
+No style is "the scientific one": APA comes from psychology, Vancouver from medicine, Chicago from history, MLA from literature, IEEE from engineering. Metadata is stored once, complete and verified; the style only presents it, chosen by destination and discipline. With BibTeX/BibLaTeX and CSL (Zotero, Pandoc) the bibliography is generated, not rewritten by hand.
+
+Detail: [docs/estilos-de-citacion.en.md](docs/estilos-de-citacion.en.md).
+
 ## Templates
 
 - [plantillas/bitacora-busqueda.en.md](plantillas/bitacora-busqueda.en.md) — route travelled, exact strings and documented gaps.

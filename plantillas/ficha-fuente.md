@@ -2,7 +2,8 @@
 
 # Ficha de fuente
 
-- **Cita completa (APA):**
+- **Metadatos completos (autores completos, título literal, fuente, año, volumen, páginas):**
+- **Estilo de presentación elegido y motivo (destino/disciplina):**
 - **DOI o enlace estable:**
 - **Fecha de consulta:**
 - **Tipo:** estudio primario / revisión / metaanálisis / documento institucional / preprint / opinión

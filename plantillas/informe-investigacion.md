@@ -30,7 +30,7 @@
 
 ## Fuentes
 
-[Lista APA con DOI o enlace estable y fecha de consulta por fuente.]
+[Lista en el estilo declarado del documento —APA, Vancouver, Chicago, MLA, IEEE u otro según destino y disciplina— generada desde los metadatos verificados, con DOI o enlace estable y fecha de consulta por fuente.]
 
 ## Bitácora
 

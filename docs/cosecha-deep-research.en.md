@@ -4,7 +4,7 @@
 
 Author: **Lucas Mateo Tabares Franco**
 
-Review of 10 GitHub `deep-research` projects. Verdict: adopt none wholesale; harvest ideas with original code and text, with credit, and keep 3 observation forks. None verifies retractions, APA 7, or primary sources as this method requires; several depend on paid APIs.
+Review of 10 GitHub `deep-research` projects. Verdict: adopt none wholesale; harvest ideas with original code and text, with credit, and keep 3 observation forks. None verifies retractions, citations against primary sources, or bibliographies in the destination style as this method requires; several depend on paid APIs.
 
 ## Observation forks
 

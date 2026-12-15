@@ -4,7 +4,7 @@
 
 Autor: **Lucas Mateo Tabares Franco**
 
-Revisión de 10 proyectos `deep-research` de GitHub. Veredicto: no adoptar ninguno entero; cosechar ideas con código y texto propios, con crédito, y mantener 3 forks en observación. Ninguno verifica retractaciones, APA 7 ni fuente primaria como exige este método; varios dependen de APIs pagas.
+Revisión de 10 proyectos `deep-research` de GitHub. Veredicto: no adoptar ninguno entero; cosechar ideas con código y texto propios, con crédito, y mantener 3 forks en observación. Ninguno verifica retractaciones, citas contra fuente primaria ni bibliografías en el estilo del destino como exige este método; varios dependen de APIs pagas.
 
 ## Forks en observación
 

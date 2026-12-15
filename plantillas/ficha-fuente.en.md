@@ -2,7 +2,8 @@
 
 # Source record
 
-- **Full citation (APA):**
+- **Complete metadata (full authors, literal title, source, year, volume, pages):**
+- **Chosen presentation style and reason (destination/discipline):**
 - **DOI or stable link:**
 - **Consultation date:**
 - **Type:** primary study / review / meta-analysis / institutional document / preprint / opinion

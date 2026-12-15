@@ -89,6 +89,12 @@ python3 herramientas/verificar_dois.py --archivo dois.txt
 
 Detalle: [docs/verificacion-de-citas.md](docs/verificacion-de-citas.md).
 
+## Estilos de citación
+
+Ningún estilo es «el científico»: APA es de psicología, Vancouver de medicina, Chicago de historia, MLA de literatura, IEEE de ingeniería. Los metadatos se guardan una sola vez, completos y verificados; el estilo solo los presenta, y se elige por destino y disciplina. Con BibTeX/BibLaTeX y CSL (Zotero, Pandoc) la bibliografía se genera, no se reescribe a mano.
+
+Detalle: [docs/estilos-de-citacion.md](docs/estilos-de-citacion.md).
+
 ## Plantillas
 
 - [plantillas/bitacora-busqueda.md](plantillas/bitacora-busqueda.md) — ruta recorrida, cadenas exactas y vacíos documentados.

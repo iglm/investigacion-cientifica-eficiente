@@ -9,7 +9,7 @@ Una bibliografía bonita no es una bibliografía verificada. Antes de entregar, 
 1. **DOI contra Crossref:** cada DOI existe y su título, autores y año coinciden con la ficha citada.
 2. **Retractaciones y correcciones:** se revisa el campo de actualizaciones del registro (`update-to` en Crossref) y, en las citas de peso, la página de la editorial.
 3. **Metadatos completos:** revista, volumen y páginas se comparan contra el registro completo; un delegado puede leer la fuente y aun así copiar mal sus metadatos.
-4. **Sin «et al.» en la bibliografía:** APA exige la lista de autores según la regla de la edición vigente; una ficha incompleta se completa en la fuente primaria o se retira.
+4. **Autores completos en el registro interno:** ningún estilo manda sobre la ficha guardada; el «et al.» o la abreviatura son presentación de cada estilo (APA, Vancouver, Chicago, MLA, IEEE…), no del registro. Una ficha incompleta se completa en la fuente primaria o se retira. Ver [estilos-de-citacion.md](estilos-de-citacion.md).
 5. **Duplicados:** la misma obra citada dos veces con fichas ligeramente distintas se fusiona en una sola entrada.
 
 La herramienta [../herramientas/verificar_dois.py](../herramientas/verificar_dois.py) hace la primera pasada (existencia, título, autores, año y actualizaciones) usando solo la biblioteca estándar de Python y la API pública de Crossref. El programa enfoca la lectura; no la sustituye: lo que marque en rojo lo resuelve una persona leyendo la página editorial.

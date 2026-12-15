@@ -11,7 +11,7 @@ A pretty bibliography is not a verified bibliography. Before delivery, every ref
 1. **DOI against Crossref:** each DOI exists and its title, authors, and year match the cited record.
 2. **Retractions and corrections:** check the update field of the record (`update-to` in Crossref) and, for weighty citations, the publisher's page.
 3. **Complete metadata:** journal, volume, and pages are compared against the full record; a delegate may read the source and still copy its metadata wrong.
-4. **No "et al." in the bibliography:** APA requires the author list according to the rule of the current edition; an incomplete record is completed from the primary source or withdrawn.
+4. **Complete authors in the internal record:** no style rules over the stored record; "et al." and abbreviations are presentation choices of each style (APA, Vancouver, Chicago, MLA, IEEE…), not of the record. An incomplete record is completed from the primary source or withdrawn. See [estilos-de-citacion.en.md](estilos-de-citacion.en.md).
 5. **Duplicates:** the same work cited twice with slightly different records is merged into a single entry.
 
 The tool [../herramientas/verificar_dois.py](../herramientas/verificar_dois.py) does the first pass (existence, title, authors, year, and updates) using only the Python standard library and Crossref's public API. The program focuses the reading; it does not replace it: whatever it flags in red is resolved by a person reading the publisher's page.
