@@ -118,3 +118,12 @@ The method is also designed for agents: the standard is copied into the assignme
 ## How to cite
 
 Tabares Franco, L. M. (2026). *Investigación científica eficiente: método abierto de búsqueda, verificación y etiquetado de evidencia* [Efficient scientific research: an open method for searching, verification and evidence labelling]. GitHub. https://github.com/iglm/investigacion-cientifica-eficiente
+
+## Improvements 2026-12-15
+
+- [benchmark-citas](docs/benchmark-citas.en.md)
+- [bibliografia-csl](docs/bibliografia-csl.en.md)
+- [ejemplos-disciplinas](docs/ejemplos-disciplinas.en.md)
+- [red-local-egress](docs/red-local-egress.en.md)
+- [grafo-enlaces](docs/grafo-enlaces.en.md)
+- [flujo-diario](docs/flujo-diario.en.md)

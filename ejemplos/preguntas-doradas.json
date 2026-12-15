@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cafe-polinizacion",
+    "pregunta": "¿Cuánto aportan insectos al rendimiento en cereza en café colombiano?",
+    "doi": "10.1016/j.agsy.2023.103783",
+    "etiqueta": "[directa]",
+    "retractado": false,
+    "cifra": "26,9",
+    "nota": "Ejemplo de formato; verificar DOI real del caso antes de uso productivo"
+  },
+  {
+    "id": "arroz-peces-metano",
+    "pregunta": "¿Efecto arroz-peces en rendimiento y metano?",
+    "doi": "10.0000/ejemplo",
+    "etiqueta": "[extrapolación]",
+    "retractado": false,
+    "cifra": "+29",
+    "nota": "Ficticio para formato"
+  }
+]
