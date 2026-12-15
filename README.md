@@ -127,3 +127,4 @@ Tabares Franco, L. M. (2026). *Investigación científica eficiente: método abi
 - [red-local-egress](docs/red-local-egress.md)
 - [grafo-enlaces](docs/grafo-enlaces.md)
 - [flujo-diario](docs/flujo-diario.md)
+- [metodologia-auditorias](docs/metodologia-auditorias.md)
