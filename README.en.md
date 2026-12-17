@@ -1,4 +1,4 @@
-[Español](README.md) · **English**
+<p align="center"><a href="README.md">Español</a> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">中文简体</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ru.md">Русский</a> · <a href="README.hi.md">हिन्दी</a></p>
 
 # Efficient Scientific Research
 
@@ -45,7 +45,7 @@ Think of a labelled sack: it is not enough that the contents look good; the labe
 | 6. Verification | DOIs against Crossref, retractions, citation sampling, number reconciliation | Verification report |
 | 7. Delivery | Answer with linked sources, conflicts, gaps and what remained unverified | Final report with search log |
 
-Full detail: [docs/metodo-completo.en.md](docs/metodo-completo.en.md).
+Full detail: [docs/metodo-completo.md](docs/metodo-completo.md).
 
 ## Lane searching
 
@@ -59,7 +59,7 @@ Efficiency comes from searching in the right order, not from searching more:
 
 Queries are designed with the domain's controlled vocabulary (thesauri such as AGROVOC in agriculture) and the scientific name alongside the common name when applicable. For each key source, citations are hunted in both directions: its references and who cites it.
 
-Detail: [docs/carriles-de-busqueda.en.md](docs/carriles-de-busqueda.en.md).
+Detail: [docs/carriles-de-busqueda.md](docs/carriles-de-busqueda.md).
 
 ## Evidence labels
 
@@ -69,7 +69,7 @@ Detail: [docs/carriles-de-busqueda.en.md](docs/carriles-de-busqueda.en.md).
 | `[extrapolation]` | Measured in another context and applied with declared caution |
 | `[to verify]` | Claim without a verified source yet; it supports no recommendation |
 
-Detail: [docs/etiquetas-de-evidencia.en.md](docs/etiquetas-de-evidencia.en.md).
+Detail: [docs/etiquetas-de-evidencia.md](docs/etiquetas-de-evidencia.md).
 
 ## Citation verification
 
@@ -87,23 +87,23 @@ python3 herramientas/verificar_dois.py 10.1016/j.agsy.2023.103783
 python3 herramientas/verificar_dois.py --archivo dois.txt
 ```
 
-Detail: [docs/verificacion-de-citas.en.md](docs/verificacion-de-citas.en.md).
+Detail: [docs/verificacion-de-citas.md](docs/verificacion-de-citas.md).
 
 ## Citation styles
 
 No style is "the scientific one": APA comes from psychology, Vancouver from medicine, Chicago from history, MLA from literature, IEEE from engineering. Metadata is stored once, complete and verified; the style only presents it, chosen by destination and discipline. With BibTeX/BibLaTeX and CSL (Zotero, Pandoc) the bibliography is generated, not rewritten by hand.
 
-Detail: [docs/estilos-de-citacion.en.md](docs/estilos-de-citacion.en.md).
+Detail: [docs/estilos-de-citacion.md](docs/estilos-de-citacion.md).
 
 ## Templates
 
-- [plantillas/bitacora-busqueda.en.md](plantillas/bitacora-busqueda.en.md) — route travelled, exact strings and documented gaps.
-- [plantillas/ficha-fuente.en.md](plantillas/ficha-fuente.en.md) — one card per source read.
-- [plantillas/informe-investigacion.en.md](plantillas/informe-investigacion.en.md) — delivery structure with conflicts and gaps.
+- [plantillas/bitacora-busqueda.md](plantillas/bitacora-busqueda.md) — route travelled, exact strings and documented gaps.
+- [plantillas/ficha-fuente.md](plantillas/ficha-fuente.md) — one card per source read.
+- [plantillas/informe-investigacion.md](plantillas/informe-investigacion.md) — delivery structure with conflicts and gaps.
 
 ## Example
 
-[ejemplos/ejemplo-pregunta.en.md](ejemplos/ejemplo-pregunta.en.md) shows the method applied to a generic question, with fictitious data marked as fictitious.
+[ejemplos/ejemplo-pregunta.md](ejemplos/ejemplo-pregunta.md) shows the method applied to a generic question, with fictitious data marked as fictitious.
 
 ## Use with AI agents
 
@@ -121,13 +121,13 @@ Tabares Franco, L. M. (2026). *Investigación científica eficiente: método abi
 
 ## Improvements 2026-12-15
 
-- [benchmark-citas](docs/benchmark-citas.en.md)
-- [bibliografia-csl](docs/bibliografia-csl.en.md)
-- [ejemplos-disciplinas](docs/ejemplos-disciplinas.en.md)
-- [red-local-egress](docs/red-local-egress.en.md)
-- [grafo-enlaces](docs/grafo-enlaces.en.md)
-- [flujo-diario](docs/flujo-diario.en.md)
-- [metodologia-auditorias](docs/metodologia-auditorias.en.md)
+- [benchmark-citas](docs/benchmark-citas.md)
+- [bibliografia-csl](docs/bibliografia-csl.md)
+- [ejemplos-disciplinas](docs/ejemplos-disciplinas.md)
+- [red-local-egress](docs/red-local-egress.md)
+- [grafo-enlaces](docs/grafo-enlaces.md)
+- [flujo-diario](docs/flujo-diario.md)
+- [metodologia-auditorias](docs/metodologia-auditorias.md)
 
 <!-- donaciones-lucas-mateo -->
 ## Support this project
